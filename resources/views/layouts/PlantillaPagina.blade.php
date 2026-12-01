@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>@yield('title', 'Gestión de horarios')</title>
+
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
+
+    @stack('styles')
+</head>
+
+<body>
+    <nav>
+        <a href="/inici">Iniciar sessió</a>
+    </nav>
+    <main>
+        @yield('content')
+    </main>
+    <footer>
+        <p>Gestión de horarios y coberturas</p>
+    </footer>
+    @stack('scripts')
+</body>
+</html>

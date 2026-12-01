@@ -12,8 +12,8 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('departaments', function (Blueprint $table) {
-            $table->id();
-            $table->timestamps();
+            $table->id('id_dep');
+            $table->string('nom_dep')->unique();
         });
     }
 

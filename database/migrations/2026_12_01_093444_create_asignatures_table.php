@@ -12,8 +12,8 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('asignatures', function (Blueprint $table) {
-            $table->id();
-            $table->timestamps();
+           $table->id('id_asig');
+           $table->string('nom_asig');
         });
     }
 

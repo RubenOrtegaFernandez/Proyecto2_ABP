@@ -12,8 +12,9 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('grups', function (Blueprint $table) {
-            $table->id();
-            $table->timestamps();
+            $table->id('id_grup');
+            $table->string('nom_grup');
+            $table->string('codi_grup')->unique();
         });
     }
 

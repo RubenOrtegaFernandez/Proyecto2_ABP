@@ -12,8 +12,10 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('cursos', function (Blueprint $table) {
-            $table->id();
-            $table->timestamps();
+            $table->id('id_curs');
+            $table->string('nom_curs')->unique();
+            $table->unsignedSmallInteger('any_inici');
+            $table->unsignedSmallInteger('any_final');
         });
     }
 

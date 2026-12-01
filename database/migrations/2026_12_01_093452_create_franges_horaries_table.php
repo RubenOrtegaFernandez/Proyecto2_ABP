@@ -12,8 +12,10 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('franges_horaries', function (Blueprint $table) {
-            $table->id();
-            $table->timestamps();
+            $table->id('id_franja');
+            $table->unsignedTinyInteger('num_franja')->unique();
+            $table->time('hora_inici')->nullable();
+            $table->time('hora_final')->nullable();
         });
     }
 
