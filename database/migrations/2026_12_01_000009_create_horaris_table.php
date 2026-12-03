@@ -16,7 +16,7 @@ return new class extends Migration
             $table->foreignId('id_curs')->constrained('cursos', 'id_curs');
             $table->foreignId('id_prof')->constrained('profesors', 'id_prof');
             $table->foreignId('id_etapa')->nullable()->constrained('etapes_educatives', 'id_etapa');
-            $table->foreignId('id_grup')->constrained('grups', 'id_grup');
+            $table->foreignId('id_grup')->nullable()->constrained('grups', 'id_grup');            
             $table->foreignId('id_asig')->constrained('asignatures', 'id_asig');
             $table->foreignId('id_aula')->nullable()->constrained('aules', 'id_aula');
             $table->foreignId('id_franja')->constrained('franges_horaries', 'id_franja');
